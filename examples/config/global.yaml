@@ -1,0 +1,16 @@
+# Valeurs communes à toutes les bornes.
+cloud_management: false
+management:
+  gateway: 192.168.1.1
+  dhcp: false
+  dns: [192.168.1.250]
+hive:
+  name: HOMEHIVE
+  password: { keyring: hive }
+radios:
+  2.4ghz: { channel: auto, width: 20, band_steering: true, phy_mode: ax }
+  5ghz: { width: 80, band_steering: true, amsdu: true, tx_beamforming: true, phy_mode: ax }
+ssids:
+  HomeWifi:
+    bands: [2.4ghz, 5ghz]
+    security: { name: HOME, mode: wpa2-personal, passphrase: { keyring: wifi-maison } }

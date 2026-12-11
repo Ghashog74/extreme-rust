@@ -1,0 +1,24 @@
+[package]
+name = "hive-core"
+description = "Vendor-neutral model, Driver trait, plan/diff engine and driver registry for hivectl"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+# Exposes the simulated device + mock driver used by tests (here and in other crates).
+mock = []
+
+[dependencies]
+async-trait.workspace = true
+ipnet.workspace = true
+regex.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+serde_yaml.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+hive-core = { path = ".", features = ["mock"] }

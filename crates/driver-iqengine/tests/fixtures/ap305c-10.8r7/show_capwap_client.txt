@@ -1,0 +1,16 @@
+CAPWAP client:   Disabled
+Discovery interval:      5 seconds
+Heartbeat interval:     30 seconds
+Max discovery interval: 10 seconds
+Neighbor dead interval:105 seconds
+Silent interval:        15 seconds
+Wait join interval:     60 seconds
+Discovery count:         0
+Max discovery count:     3
+Retransmit count:        0
+Max retransmit count:    2
+Primary server tries:    0
+Backup server tries:     0
+Keepalives lost/sent:    0/0
+Event packet drop due to buffer shortage: 0
+Event packet drop due to loss connection: 3

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hivectl</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+          <path d="M3.5 9.5a12 12 0 0 1 17 0M6.8 12.8a7.5 7.5 0 0 1 10.4 0M10 16a3 3 0 0 1 4 0"/><circle cx="12" cy="19" r="1" fill="currentColor"/>
+        </svg>
+        <span>Hivectl</span>
+      </div>
+      <nav id="nav"></nav>
+      <div class="sidebar-foot">
+        <div class="monitor-state"><span class="dot" id="monitor-dot"></span><span id="monitor-text">Monitoring</span></div>
+        <div class="workspace" id="workspace-label" title=""></div>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h1 id="page-title"></h1>
+          <p id="page-sub" class="muted"></p>
+        </div>
+        <div id="page-actions" class="actions"></div>
+      </header>
+      <section id="view" class="view"></section>
+    </main>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

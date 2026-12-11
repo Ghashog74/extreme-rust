@@ -1,0 +1,12 @@
+State=Operational state; Chan=Channel;
+Radio=Radio profile; U=up; D=down;
+
+Name           MAC addr      Mode       State  Chan(Width)  VLAN   Radio       Hive                  SSID
+----------- -------------- ------------ ----- ------------- ---- ----------- -------------------- ----------
+Mgt0        4c23:1a00:0100    -           U     -              1      -            HOMEHIVE            -
+Eth0        4c23:1a00:0100 backhaul       U     -              1      -            HOMEHIVE            -
+Wifi0       4c23:1a00:0110 access         U       1(20MHz)     -   HIGH24             -                -
+Wifi0.1     4c23:1a00:0114 access         U       1(20MHz)     -   HIGH24          HOMEHIVE       HomeWif...
+Wifi1       4c23:1a00:0120 dual           U     36*(80MHz)     -   HIGH5G             -                -
+Wifi1.1     4c23:1a00:0120 backhaul       U     36*(80MHz)     1   HIGH5G          HOMEHIVE            -
+Wifi1.2     4c23:1a00:0124 access         U     36*(80MHz)     -   HIGH5G          HOMEHIVE       HomeWif...

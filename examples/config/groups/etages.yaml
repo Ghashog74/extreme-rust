@@ -1,0 +1,2 @@
+radios:
+  5ghz: { dfs: true }

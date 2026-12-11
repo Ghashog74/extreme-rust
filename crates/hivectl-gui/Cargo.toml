@@ -1,0 +1,30 @@
+[package]
+name = "hivectl-gui"
+description = "Desktop application for hivectl (Tauri)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[[bin]]
+name = "hivectl-gui"
+path = "src/main.rs"
+
+[features]
+default = ["iqengine"]
+iqengine = ["hivectl/iqengine"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+hivectl = { path = "../hivectl", default-features = false }
+hive-core.workspace = true
+anyhow.workspace = true
+ipnet.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+serde_yaml.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tauri = { version = "2", features = [] }

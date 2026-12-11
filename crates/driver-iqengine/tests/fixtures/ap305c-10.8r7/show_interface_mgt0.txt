@@ -1,0 +1,12 @@
+Admin state=enabled; Operational state=up;
+DHCP client=disabled;
+Default IP subnet=192.168.0.0/255.255.0.0;
+IP addr=192.168.1.251; Netmask=255.255.255.0; Default Gateway:192.168.1.1;
+IPV6 address autoconfig enable
+IPV6 global addr=fd00:db8:0000:0001:4e23:1aff:fe00:0100/64
+IPV6 link local addr=fe80::4e23:1aff:fe00:0100/64
+VLAN id=1;  Native vlan id=1; Tagging of Native vlan: disabled
+MAC addr=4c23:1a00:0100; MTU=1500;
+Rx packets=19816; errors=0; dropped=1034;
+Tx packets= 6532; errors=0; dropped=   0;
+Rx bytes=4071321 (3.883 MB); Tx bytes=1087451 (1.037 MB);

@@ -1,0 +1,12 @@
+Parent interface=none;
+Mode=backhaul; Mac learning= disabled; Admin state=enabled;
+WEB server=disable; NAT support=disable; DHCP client=disable; DHCP server=disable; DNS server=disable;
+IP addr=0.0.0.0; Netmask=0.0.0.0;
+Internal station traffic state=enabled;
+Operational state=up; Duplex=full-duplex; Speed=1000Mbps;
+LLDP state=enabled; CDP state=enabled;
+Hiveid="HOMEHIVE"; Native-vlan=1;
+MAC addr=4c23:1a00:0100; MTU=1500;
+Rx packets=78435; errors=0; dropped=3;
+Tx packets=31977; errors=0; dropped=0;
+Rx bytes=47478636 (45.279 MB); Tx bytes=6700276 (6.390 MB);

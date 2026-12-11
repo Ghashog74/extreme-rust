@@ -1,0 +1,30 @@
+[package]
+name = "hivectl"
+description = "Cloud-free management of Wi-Fi access points over SSH"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+default = ["iqengine"]
+# One feature per compiled-in driver: `--features iqengine,openwrt`.
+iqengine = ["dep:driver-iqengine"]
+
+[dependencies]
+hive-core.workspace = true
+hive-transport.workspace = true
+driver-iqengine = { workspace = true, optional = true }
+anyhow.workspace = true
+ipnet.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+serde_yaml.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+clap = { version = "4", features = ["derive", "env"] }
+keyring = "4"
+rpassword = "7"
+similar = "3"
+ratatui = "0.30"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }

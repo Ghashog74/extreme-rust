@@ -1,0 +1,13 @@
+defaults:
+  username: admin
+  password: { keyring: admin }      # hivectl secret set admin
+groups:
+  maison: { match: { site: maison } }
+  etages: { match: { role: etage }, priority: 10 }
+devices:
+  - name: AP305C-01
+    address: 192.168.1.251
+    tags: { site: maison, role: etage }
+  - name: AP305C-02
+    address: 192.168.1.252
+    tags: { site: maison, role: etage }

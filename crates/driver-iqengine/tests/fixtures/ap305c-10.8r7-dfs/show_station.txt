@@ -1,0 +1,15 @@
+Chan=channel number; Pow=Power in dBm;
+A-Mode=Authentication mode; Cipher=Encryption mode;
+A-Time=Associated time; Auth=Authenticated;
+UPID=User profile Identifier; Phymode=Physical mode;
+
+Ifname=wifi0.1, Ifindex=17, SSID=HomeWifi:
+Mac Addr       IP Addr          Chan   Tx Rate Rx Rate Pow(SNR)         A-Mode   Cipher  A-Time  VLAN Auth UPID Phymode LDPC Tx-STBC Rx-STBC    SM-PS Chan-width   MU-MIMO Release Station-State
+-------------- --------------- ------- ------- ------- -------- -------------- -------- -------- ---- ---- ---- ------- ---- ------- ------- -------- ---------- --------- ------- -------------
+0200:0000:0002 192.168.1.83      6        130M    130M  -42(54)       wpa2-psk aes ccmp 00:23:17    1  Yes    1    11ng   No    No     Yes     static    20MHz          No      No data collecting...
+0200:0000:0004 192.168.1.34      6         65M     65M  -47(49)       wpa2-psk aes ccmp 00:37:24    1  Yes    1    11ng   No    No     Yes     static    20MHz          No      No data collecting...
+
+Ifname=wifi1.2, Ifindex=19, SSID=HomeWifi:
+Mac Addr       IP Addr          Chan   Tx Rate Rx Rate Pow(SNR)         A-Mode   Cipher  A-Time  VLAN Auth UPID Phymode LDPC Tx-STBC Rx-STBC    SM-PS Chan-width   MU-MIMO Release Station-State
+-------------- --------------- ------- ------- ------- -------- -------------- -------- -------- ---- ---- ---- ------- ---- ------- ------- -------- ---------- --------- ------- -------------
+0200:0000:0005 192.168.1.121     100    680.5M      6M  -68(22)       wpa2-psk aes ccmp 00:46:45    1  Yes    1 11ax-5g  Yes    No      No     static    80MHz          No      No Good

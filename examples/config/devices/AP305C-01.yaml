@@ -1,0 +1,4 @@
+hostname: AP305C-01
+management: { ip: 192.168.1.251/24, ntp: [fr.pool.ntp.org] }
+radios:
+  5ghz: { channel: 36 }

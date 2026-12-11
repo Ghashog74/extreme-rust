@@ -1,0 +1,5 @@
+
+Interface Channel select state  Primary channel  Channel width Power ctrl state      Tx power(dbm) Use Last Selection
+--------- --------------------- ---------------- ------------- --------------------- ------------- ---------------------
+Wifi0     Enable                1                20            Enable                16            Channel:No  Power:No
+Wifi1     Disable(User disable) 36*              80            Enable                20            Channel:No  Power:No

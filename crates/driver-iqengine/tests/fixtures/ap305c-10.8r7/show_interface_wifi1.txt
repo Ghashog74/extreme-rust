@@ -1,0 +1,58 @@
+AC=access category; be=best-effort; bg=background; vi=video; vo=voice;
+AIFS=Arbitration Inter-Frame Space; Txoplimit=transmission opportunity limit;
+IDP=Intrusion detection and prevention; BGSCAN=background scan; PS=Power save;
+HT=High throughput; A-MPDU=Aggregate MAC protocol data unit;
+DFS=Dynamic Frequency Selection; CU=Channel Utilization;
+EIRP=Effective Isotropic Radiated Power (Transmit Power + Min Antenna Gain + Max TX Chains Gain);
+OFDMA=Orthogonal Frequency Division Multiple Access;
+BSS_Color= Basic Service Set Color; TWT=Target Wake Time;
+
+Summary state=Fair;
+Mode=dual; Radio disabled=no;
+Admin state=enabled; Operational state=up;
+MAC addr=4c23:1a00:0120; MTU=1500;
+Freq(Chan)=5180Mhz(36*); EIRP power=27.51dBm(20dBm + 4.50dBi + 3.01dBi); Diversity=disabled;
+Tx range=300m; Noise floor=-90dBm; Tx power control=disabled;
+Radio profile=HIGH5G; IDP profile=N/A;
+Application Essentials profile=N/A;
+Presence profile=N/A; Presence state=disabled;
+Beacon interval=100; Max clients number=100;
+Phymode=11ax-5g; Short preamble mode=enabled;
+Tx Chain=static 2; Rx Chain=static 2;
+A-MPDU=enabled; Short guard interval=disabled;
+Channel width=80Mhz; HT-protection=Green field; Deny client=none;
+AC=be; CWmin=4; CWmax=6; AIFS=3; Txoplimit=0; NoACK=disabled;
+AC=bg; CWmin=4; CWmax=10; AIFS=7; Txoplimit=0; NoACK=disabled;
+AC=vi; CWmin=3; CWmax=4; AIFS=1; Txoplimit=3008; NoACK=disabled;
+AC=vo; CWmin=2; CWmax=3; AIFS=1; Txoplimit=1504; NoACK=disabled;
+Rx packets=32490; errors=  0; dropped=2;
+Tx packets=30426; errors=188; dropped=5;
+Rx bytes=9700488 (9.251 MB); Tx bytes=41257077 (39.346 MB);
+ACSP use last selection=disabled;
+BGSCAN allow=enabled; BGSCAN during voice=disabled; BGSCAN interval=10 minutes;
+BGSCAN with client=enabled; BGSCAN with PS client=disabled; BGSCAN allow DFS home=disabled
+Number of BGSCAN=99; Number of BGSCAN requested=127; Number of BGSCAN missed=28;
+DFS=enabled; Number of detected radar signals=0; DFS static-channel restore=disabled;
+DFS backup channel=Not set;
+LLDP state=enabled; CDP state=enabled;
+Rx airtime=466.15 ms; Tx airtime=3.80 s; CRC error airtime=993.70 ms;
+Rx airtime percent=0.00%; Tx airtime percent=0.00%; CRC error airtime percent=0.01%;
+Tx utilization=1%; Rx utilization=0%; Interference utilization=0%; Total utilization=1%;
+Backhaul failover=enable; Trigger time=2s;
+Radio-share mode=off; channel-change=disable;
+Benchmark 11a score=222000; 11b score=50500; 11g score=222000; 11n score=501000; 11ac score=889000; 11ax score=1062000;
+OFDMA downlink=disabled;
+OFDMA uplink=disabled;
+TWT=disabled;
+BSS Color=0;
+A-MSDU=enabled; A-MPDU limit=1048575;
+Tx beamforming=explicit-only;
+Frameburst=disabled;
+MU-MIMO=disabled;
+Dynamic channel width=disabled;
+Alternate radio profile=disabled;
+Primary radio profile=HIGH5G;
+OFDM 80Mhz power:
+Board limit=20dBm(1) 20dBm(2) -(3) -(4); Regulatory limit=20dBm(1) 17dBm(2) -(3) -(4);
+Spectral scan=off;
+The signal by pass BPF.

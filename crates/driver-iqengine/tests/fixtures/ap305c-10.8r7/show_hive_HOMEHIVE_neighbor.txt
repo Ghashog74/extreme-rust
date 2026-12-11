@@ -1,0 +1,8 @@
+Chan=channel number; Pow=Power in dBm;
+A-Mode=Authentication mode; Cipher=Encryption mode;
+Conn-Time=Connected time; Hstate=Hive State;
+
+Mac Addr         Ifname  Chan   Tx Rate Rx Rate Pow(SNR)         A-Mode   Cipher Conn-Time   Hstate Phymode Chan-width Hive
+-------------- -------- ------- ------- ------- -------- -------------- -------- --------- -------- ------- ---------- ----
+
+Total neighbor count: 0

@@ -1,0 +1,37 @@
+radio profile HIGH5G
+radio profile HIGH5G phymode 11ax-5g
+radio profile HIGH5G dfs
+radio profile HIGH5G channel-width 80
+radio profile HIGH5G amsdu
+radio profile HIGH5G band-steering enable
+radio profile HIGH5G band-steering mode prefer-5g
+radio profile HIGH5G tx-beamforming auto
+radio profile HIGH24
+radio profile HIGH24 phymode 11ax-2g
+radio profile HIGH24 band-steering enable
+radio profile HIGH24 band-steering mode prefer-5g
+security-object HOME
+security-object HOME security protocol-suite wpa2-aes-psk ascii-key ***
+security-object HOME default-user-profile-attr 1
+ssid HomeWifi
+ssid HomeWifi security-object HOME
+hive HOMEHIVE
+hive HOMEHIVE password ***
+interface wifi0 radio profile HIGH24
+interface wifi1 radio profile HIGH5G
+interface wifi1 radio channel 100
+interface mgt0 hive HOMEHIVE
+interface wifi0 ssid HomeWifi
+interface wifi1 ssid HomeWifi
+no system led power-saving-mode
+system led brightness off
+hostname AP305C-02
+admin root-admin admin password ***
+interface mgt0 ip 192.168.1.252 255.255.255.0
+ip route net 0.0.0.0 0.0.0.0 gateway 192.168.1.1
+no interface mgt0 dhcp client
+dns server-ip 192.168.1.250
+ntp server 192.168.1.1
+clock time-zone 1
+no capwap client enable
+user-profile LAN qos-policy def-user-qos vlan-id 1 attribute 1
